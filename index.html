@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Largest Rectangle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>Largest Rectangle in Histogram</h1>
+            <p>Visualizing the maximum rectangular area inside a contiguous sequence of bars.</p>
+        </header>
+
+        <main>
+            <div class="controls">
+                <button id="btn-generate" class="btn btn-secondary">Generate Random Histogram</button>
+                <button id="btn-solve" class="btn btn-primary">Find Max Area</button>
+            </div>
+
+            <div class="visualizer-card">
+                <div id="histogram-container" class="histogram-container">
+                    </div>
+            </div>
+
+            <div class="result-card">
+                <div class="metric">
+                    <span class="label">Maximum Area:</span>
+                    <span id="txt-max-area" class="value">0</span>
+                </div>
+                <div class="metric">
+                    <span class="label">Bar Heights:</span>
+                    <span id="txt-heights" class="value">-</span>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="dist/index.js" defer></script>
+</body>
+</html>
